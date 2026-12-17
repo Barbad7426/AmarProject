@@ -4,7 +4,7 @@ import pandas as pd
 RAW = "data/raw"
 
 def load(name):
-    return pd.read_sas(f"{RAW}/{name}.xpt", format="xport", encoding="infer")
+    return pd.read_sas(f"{RAW}/{name}.xpt", format="xport", encoding="latin-1")
 
 demo = load("DEMO_L")
 bp = load("BPXO_L")

@@ -6,6 +6,7 @@ Path A: NHANES August 2021–August 2023 (CDC/NCHS), public-use files:
 - `BPXO_L`: blood pressure (three oscillometric readings)
 - `BMX_L`: body measures, including BMI
 - `SLQ_L`: sleep questionnaire
+
 Files are merged on the participant identifier `SEQN`.
 
 ## Working title
@@ -20,9 +21,10 @@ Each row represents one participant (`SEQN` is unique in every file).
 Unweighted results describe the analytic sample (n = 5,726);
 weighted results (using `WTMEC2YR`) are interpretable for the U.S.
 civilian non-institutionalized adult population aged 20+.
+
 ## Main variables and scales
 | Variable | Description | Type |
-|---
+|---|---|---|
 | `SBP` | Mean of up to three systolic BP readings (mmHg) | Quantitative, continuous |
 | `SLEEP_WEEK` | Weekly average sleep: (5 × weekday + 2 × weekend) / 7 (hours) | Quantitative, continuous |
 | `SLEEP_CAT` | Short (<7h), Normal (7–9h), Long (>9h) | Ordinal |
@@ -38,10 +40,9 @@ civilian non-institutionalized adult population aged 20+.
 ## Initial hypothesis
 Shorter sleep duration is associated with higher systolic blood
 pressure in U.S. adults.
+
 ## Type of question
-Associational: the aim is to examine whether sleep duration is
-related to systolic blood pressure, not to predict BP for new
-individuals.
+This project examines the association between sleep duration and systolic blood pressure.
 
 ## Initial limitations
 1. **Self-reported sleep:** sleep duration comes from a questionnaire,
